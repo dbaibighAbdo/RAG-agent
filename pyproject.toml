@@ -1,0 +1,18 @@
+[project]
+name = "rag-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph",
+     "langchain",
+     "langchain_community",
+     "tiktoken",
+     "langchain-nomic "nomic[local]"",
+     "langchain-ollama",
+     "scikit-learn",
+     "langgraph",
+     "tavily-python",
+     "bs4",
+]
